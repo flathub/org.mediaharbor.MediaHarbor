@@ -37,8 +37,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/MediaHarbor/mediaharbor.git
-        tag: v3.0.0
-        commit: 9c260b495e2e9951ff3ade6dc4e2a2c300574bec
+        tag: v3.1.0
+        commit: 7b01bc4ce20d05c012a3042fcbdbbf2ed67a7e35
 
       - cargo-sources.json
 
